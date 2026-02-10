@@ -1,0 +1,1 @@
+gh api repos/disuye/ffab-releases/releases --jq '.[].assets[] | "\(.name): \(.download_count)"'
