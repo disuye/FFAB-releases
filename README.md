@@ -160,6 +160,20 @@ Batch process movie files, filter the audio, then re-combined with original vide
 
 ---
 
+## View Log & Log File
+
+From the Settings panel, configure the Log Level and Log File options. Logging is useful for debugging FFmpeg issues, or capturing analysis data from Astats etc.</p>
+
+![Real-time preview of FFmpeg log data](./readme/ffab-viewlog.png)
+*Real-time preview of FFmpeg log data*
+
+![Choose the amount of logging you need...](./readme/ffab-loglevel.png)
+*Choose the amount of logging you need...*
+
+![... and where to save the log data](./readme/ffab-logfile.png)
+*... and where to save the log data*
+---
+
 ## Audio Previews
 
 Instant audio preview of FFmpeg filter chains, plus a helpful waveform image and scrub playhead. Highlight any audio file in the Main File List, click [Generate Preview] in either the main app window or from within the larger pop-out Audio Preview window, then press [Play].
@@ -447,6 +461,8 @@ Linux users will probably need to run the following Terminal command to get real
 ```GST_PLUGIN_SYSTEM_PATH=/usr/lib/$(uname -m)-linux-gnu/gstreamer-1.0 ./FFAB_version_.AppImage```
 
 (This is related to a GStreamer-bundling rabbit hole I don't have time for right now. But if someone in the Linux community wants to tidy this up, email me. ARM64 tested, x86_64 untested.)
+
+Windows: Contact me if you are willing to build &amp; test for the Windows community. Must have prior Qt 6.7.3 / 6.10.1 / CMake / windeployqt app experience (quirks galore!) but FFAB has no troublesome dependencies, and FFmpeg is not bundled.
 
 
 | Platform | Status |
