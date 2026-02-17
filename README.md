@@ -4,6 +4,8 @@ Public repo for FFAB DMG/ZIP files.
 
 FFAB development repo is currently private.
 
+Source code for FFAB planned by summer 2026.
+
 # FFAB Overview
 
 [www.disuye.com/ffab](https://www.disuye.com/ffab/)
